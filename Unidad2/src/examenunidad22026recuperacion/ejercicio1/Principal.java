@@ -18,7 +18,6 @@ public class Principal {
 		while(opcion!=5) {
 			if (opcion==1) {
 				Funcionalidades.mostrarSalas(salas, reservadas);
-				opcion=Funcionalidades.mostrarMenu();
 			}else if (opcion==2) {
 				int sala=Funcionalidades.pedirIndiceSala();
 				if (Funcionalidades.reservarSala(reservadas, sala)) {
@@ -26,7 +25,6 @@ public class Principal {
 				}else {
 					System.out.println("Error: la sala ya se encuentra reservada.");
 				}
-				opcion=Funcionalidades.mostrarMenu();
 
 				
 			}else if (opcion==3) {
@@ -36,14 +34,15 @@ public class Principal {
 				}else {
 					System.out.println("Error: la sala ya se encuentra libre.");
 				}
-				opcion=Funcionalidades.mostrarMenu();
 
 				
 			}else if (opcion == 4) {
 				System.out.println("Cantidad de salas reservadas: " + Funcionalidades.contarReservadas(reservadas));
-				opcion=Funcionalidades.mostrarMenu();
 
 			}
+			
+			opcion=Funcionalidades.mostrarMenu();
+
 		}
 		System.out.println("Programa terminado.");
 		

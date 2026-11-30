@@ -23,7 +23,6 @@ public class Ejercicio2 {
 			}
 		}
 			
-		
 		System.out.println("Nombre original: " + nombreOriginal);
 		System.out.println("Numero de palabras reales: " + numPalabras);
 		System.out.println("Nombre corregido: " + nombreFormateado);
