@@ -15,6 +15,11 @@ public class Persona {
 	}
 	
 	//Métodos
+	
+	public void mostrarInfo() {
+		System.out.println("Soy una persona, me llamo " + this.nombre + " y tengo " + this.edad + " años.");
+	}
+	
 	public void saludar() {
 		System.out.println("Hola, mi nombre es " + this.nombre + " y tengo " + this.edad + " años.");
 	}

@@ -4,12 +4,13 @@ public class Principal {
 
 	public static void main(String[] args) {
 
-		int a = 25;
-		Persona p = new Persona();
-		Persona p1 = new Persona("Manolo",72);
 		
-		p.saludar();
-		p1.saludar();
+		Estudiante e1 = new Estudiante("Mario",19,"1º DAW");
+		Profesor p1 = new Profesor("Miguel",28,"Informática");
+		
+		e1.mostrarInfo();
+		p1.mostrarInfo();
+		
 				
 	}
 }
