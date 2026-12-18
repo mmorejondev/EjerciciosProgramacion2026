@@ -3,7 +3,7 @@ package ejemplosclases;
 public class Persona {
 
 	//Atributos
-	String nombre;
+	private String nombre;
 	int edad;
 	
 	public Persona() {
@@ -16,7 +16,7 @@ public class Persona {
 	
 	//Métodos
 	
-	public void mostrarInfo() {
+	void mostrarInfo() {
 		System.out.println("Soy una persona, me llamo " + this.nombre + " y tengo " + this.edad + " años.");
 	}
 	

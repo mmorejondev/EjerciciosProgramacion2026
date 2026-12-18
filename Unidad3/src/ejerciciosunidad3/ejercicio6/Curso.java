@@ -5,6 +5,7 @@ public class Curso {
 	private String nombreCurso;
 	private Estudiante [] estudiantes;
 	private int cantidadAprobados;
+	private int cantidadSuspensos;
 	private final int cantidadEstudiantes=10;
 	private int posicionInsercion;
 	
@@ -20,11 +21,11 @@ public class Curso {
 	}
 	
 	public Estudiante[] getEstudiantes() {
-		return estudiantes;
+		return this.estudiantes;
 	}
 
 	public int getCantidadAprobados() {
-		return cantidadAprobados;
+		return this.cantidadAprobados;
 	}
 	
 	public String getNombre() {
@@ -37,14 +38,16 @@ public class Curso {
 			this.posicionInsercion++;
 			if (e.getCalificacion()>=5.0)
 				this.cantidadAprobados++;
+			else
+				this.cantidadSuspensos++;
 		}else {
 			System.out.println("ERROR: El curso está completo. No se pueden agregar más estudiantes.");
 		}
 		
 	}
 	
-	public int contarSuspensos() {
-		return this.cantidadEstudiantes-this.cantidadAprobados;
+	private int contarSuspensos() {
+		return this.cantidadSuspensos;
 	}
 	
 	public void mostrarInformacionEstudiantes() {
